@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Cairo', system-ui, sans-serif;
+    
+    --color-primary: #115e59; /* teal-800 mostly matches design */
+    --color-primary-dark: #0f4c47;
+    --color-primary-light: #ccfbf1; /* teal-100 */
+    --color-sidebar-bg: #f0fdfa; /* teal-50 equivalent */
+    --color-bg-light: #f8fafc; /* slate-50 */
+    --color-text-main: #334155; /* slate-700 */
+}
+
+@layer base {
+    body {
+        @apply font-sans bg-bg-light text-text-main antialiased selection:bg-primary-light selection:text-primary;
+        direction: rtl;
+    }
+}
